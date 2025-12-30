@@ -1,4 +1,11 @@
-__Latest release: v1.0.1__
+__Latest release: v1.0.2__
+
+__v1.0.2__
+
+* Rearranged the source code to implement 3DEG functionalities
+* **3DEG mobility mechanisms implemented - part 1**
+* Test released to TestPyPI is successful
+* **Released to PyPI repository (accessible with pip install)**
 
 __v1.0.1__
 
