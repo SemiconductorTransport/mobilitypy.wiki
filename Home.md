@@ -13,8 +13,9 @@ mobilitypy package capabilities:
         3.3 calculate_sheet_resitance()
         3.4 calculate_figure_of_merit()
     4. Mobility3DCarrier class [*Work in progress]
-        4.1 calculate_3D_mobility()
-        4.2 Dislocation_3D_Tc_Tq_ratio()
+        4.1 calculate_scaled_Fermi_energy()
+        4.2 calculate_3D_mobility()
+        4.3 Dislocation_3D_Tc_Tq_ratio()
     5. Plottings class
         5.1 plot_2d_carrier_mobilities()
         5.2 plot_2d()
