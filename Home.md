@@ -1,7 +1,8 @@
-Welcome to the mobilitypy wiki!
+Welcome to the ``mobilitypy`` wiki!
+
+``mobilitypy`` package capabilities:
 
 ```
-mobilitypy package capabilities:
     1. DataBase class
         1.1 print_database()
         1.2 update_database()
