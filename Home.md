@@ -15,10 +15,11 @@ Welcome to the ``mobilitypy`` wiki!
         3.4 calculate_figure_of_merit()
     4. Mobility3DCarrier class [*Work in progress]
         4.1 calculate_3DEC_props()
-        4.2 calculate_3D_mobility()
+        4.2 calculate_FD_integrals()
+        4.3 calculate_3D_mobility()
     5. Plottings class
-        5.1 plot_2d_carrier_mobilities()
-        5.2 plot_2d()
+        5.1 plot_2d()
+        5.2 plot_2d_carrier_mobilities()
         5.3 save_figure()
     6. PlotQuasi3DFuns class 
         6.1 InterPolation()
