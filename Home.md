@@ -14,9 +14,10 @@ Welcome to the ``mobilitypy`` wiki!
         3.3 calculate_sheet_resitance()
         3.4 calculate_figure_of_merit()
     4. Mobility3DCarrier class [*Work in progress]
-        4.1 calculate_3DEC_props()
+        4.1 calculate_elec_props_from_3DEC()
         4.2 calculate_FD_integrals()
         4.3 calculate_3D_mobility()
+        4.4 calculate_3DEC_props()
     5. Plottings class
         5.1 plot_2d()
         5.2 plot_2d_carrier_mobilities()
