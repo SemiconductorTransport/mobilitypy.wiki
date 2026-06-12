@@ -5,7 +5,8 @@ Welcome to the ``mobilitypy`` wiki!
 ```
     1. DataBase class
         1.1 print_database()
-        1.2 update_database()
+        1.2 print_materials_available_in_database()
+        1.3 update_database()
     2. AlloyParams class
         2.1 get_alloy_params()
     3. Mobility2DCarrier class
